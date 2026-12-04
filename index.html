@@ -521,8 +521,10 @@ footer .logo b{color:#fff}
         <input required type="tel" placeholder="Telefon Numaranız" name="tel">
         <select name="birim"><option>Gebelik Takibi</option><option>Ağrısız Doğum</option><option>Aşılama ve Tüp Bebek</option><option>Jinekolojik Muayene</option><option>Çocuk Sağlığı</option><option>Diğer</option></select>
         <textarea rows="2" placeholder="Mesajınız (isteğe bağlı)" name="mesaj"></textarea>
-        <button class="btn btn-primary" type="submit">Gönder <svg class="i"><use href="#i-arrow"/></svg></button>
-        <p class="form-ok" id="formOk">E-posta uygulamanız açıldı, göndermeyi unutmayın. 💗</p>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+        <label style="display:flex;gap:8px;align-items:flex-start;font-size:.8rem;color:var(--muted);line-height:1.4"><input type="checkbox" required style="margin-top:3px;width:auto"> Bilgilerimin randevu talebim için klinik tarafından kullanılmasını kabul ediyorum.</label>
+        <button class="btn btn-primary" type="submit" id="formBtn">Randevu İste<svg class="i"><use href="#i-arrow"/></svg></button>
+        <p class="form-ok" id="formOk">Talebiniz bize ulaştı, en kısa sürede sizi arayacağız. 💗</p>
       </form>
     </div>
   </div>
@@ -598,10 +600,18 @@ addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>10),{pa
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-document.getElementById('form').onsubmit=e=>{e.preventDefault();const f=e.target;
-  const body=`Ad Soyad: ${f.ad.value}\nTelefon: ${f.tel.value}\nBirim: ${f.birim.value}\n\n${f.mesaj.value}`;
-  location.href=`mailto:ozelizmitkdm@hotmail.com?subject=${encodeURIComponent('Randevu Talebi - '+f.birim.value)}&body=${encodeURIComponent(body)}`;
-  document.getElementById('formOk').style.display='block'};
+// Randevu formu: FormSubmit ile doğrudan klinik e-postasına gönderilir
+document.getElementById('form').onsubmit=async e=>{e.preventDefault();const f=e.target,btn=document.getElementById('formBtn'),ok=document.getElementById('formOk');
+  if(f._honey.value)return;
+  btn.disabled=true;btn.style.opacity=.6;
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/ozelizmitkdm@hotmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({_subject:'Online Randevu Talebi - '+f.birim.value,_template:'table','Ad Soyad':f.ad.value,'Telefon':f.tel.value,'Birim':f.birim.value,'Mesaj':f.mesaj.value||'-'})});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok||d.success==='false'||d.success===false)throw 0;
+    ok.textContent='Talebiniz bize ulaştı, en kısa sürede sizi arayacağız. 💗';ok.style.color='';f.reset();
+  }catch(_){ok.textContent='Gönderilemedi, lütfen 0 (262) 333 00 26 numarasından bizi arayın.';ok.style.color='var(--rose-d)'}
+  ok.style.display='block';btn.disabled=false;btn.style.opacity=''};
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 </body>
