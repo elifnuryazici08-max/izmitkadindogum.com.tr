@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Özel İzmit Kadın Doğum ve Çocuk Sağlığı Tıp Merkezi | Kocaeli</title>
-<meta name="description" content="Özel İzmit Kadın Doğum ve Çocuk Sağlığı Tıp Merkezi: ağrısız doğum, gebelik takibi, jinekoloji, aşılama ve tüp bebek, menopoz, çocuk sağlığı. Cedit Mah. Halit Molla Sok. No:7 İzmit/Kocaeli · 0262 333 00 26">
+<meta name="description" content="Özel İzmit Kadın Doğum ve Çocuk Sağlığı Tıp Merkezi: gebelik takibi, jinekoloji, aşılama ve tüp bebek, menopoz, çocuk sağlığı. Cedit Mah. Halit Molla Sok. No:7 İzmit/Kocaeli · 0262 333 00 26">
 <link rel="icon" href="img/izmitkdmlogo-footer.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -233,6 +233,14 @@ footer .logo b{color:#fff}
 .fab .ig{background:linear-gradient(45deg,#f9a03f,#e1306c 55%,#8a3ab9)}
 .ph-tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600}
 
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gal{position:relative;padding:0;border:0;background:var(--rose-l);border-radius:var(--r);overflow:hidden;cursor:zoom-in;box-shadow:var(--shadow);font:inherit}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;transition:transform .6s}
+.gal:hover img{transform:scale(1.04)}
+.gal span{position:absolute;right:14px;bottom:14px;background:rgba(255,255,255,.92);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600}
+.modal-box.photo{width:auto;max-width:94vw;padding:0;overflow:hidden}
+.modal-box.photo img{display:block;max-width:94vw;max-height:88vh;width:auto;height:auto}
+
 @media (max-width:1024px){
   .stats-grid{grid-template-columns:1fr 1fr;row-gap:22px}
   .feat:nth-child(2){border:0}
@@ -253,6 +261,7 @@ footer .logo b{color:#fff}
   .stats-grid{grid-template-columns:1fr;row-gap:18px;padding:24px 8px}
   .feat{border:0}
   .svc-grid,.vid-grid,.t-grid,.contact-grid{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:1fr 1fr;gap:10px}.gal span{right:8px;bottom:8px;padding:4px 10px;font-size:.72rem}
   .cta-band{padding:32px 22px}
   .topbar .hide-m{display:none}
   .f-grid{grid-template-columns:1fr}
@@ -325,14 +334,14 @@ footer .logo b{color:#fff}
     <div class="reveal">
       <span class="eyebrow">Özel İzmit Kadın Doğum ve Çocuk Sağlığı Tıp Merkezi</span>
       <h1>Hayatınızın en özel yolculuğunda <em>yalnız değilsiniz.</em></h1>
-      <p class="lead">Gebeliğin ilk gününden bebeğinizi kucağınıza aldığınız ana kadar; uzman kadromuz, modern tıbbi cihazlarımız ve birey odaklı yaklaşımımızla her adımda yanınızdayız.</p>
+      <p class="lead">Kadın sağlığının her döneminde, gebelik takibinden çocuk sağlığına; uzman kadromuz, modern tıbbi cihazlarımız ve birey odaklı yaklaşımımızla her adımda yanınızdayız.</p>
       <div class="hero-cta">
         <a href="http://www.medisoftweb.com/default.asp?FIRMAID=2533&amp;Button=" target="_blank" rel="noopener" class="btn btn-primary">Online Randevu Al <svg class="i"><use href="#i-arrow"/></svg></a>
         <a href="tel:+902623330026" class="btn btn-ghost"><svg class="i"><use href="#i-phone"/></svg> 0262 333 00 26</a>
       </div>
       <div class="trust">
         <span class="check"><svg class="i" style="width:14px;height:14px"><use href="#i-check"/></svg></span>
-        <div><b style="color:var(--ink)">Ağrısız doğum</b> merkezimizde uygulanmaktadır.</div>
+        <div><b style="color:var(--ink)">SGK ve özel sigortalarla</b> anlaşmalıyız.</div>
       </div>
     </div>
     <div class="hero-art reveal">
@@ -384,7 +393,6 @@ footer .logo b{color:#fff}
       <p>Detaylı bilgi için kartlara tıklayın.</p>
     </div>
     <div class="svc-grid">
-      <div class="svc featured reveal" data-svc="agrisiz"><span class="badge">Merkezimizde Uygulanmaktadır</span><div class="ic"><svg><use href="#i-calm"/></svg></div><h3>Ağrısız Doğum</h3><p>Doğumda veya sezaryende ağrı hissini ortadan kaldıran bölgesel anestezi yöntemi.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
       <div class="svc reveal" data-svc="gebelik"><div class="ic"><svg><use href="#i-preg"/></svg></div><h3>Gebelik (Obstetri)</h3><p>Hafta hafta gebelik takibi ile siz ve bebeğiniz güvende.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
       <div class="svc reveal" data-svc="jinekoloji"><div class="ic"><svg><use href="#i-flower"/></svg></div><h3>Genel Jinekoloji</h3><p>Düzenli jinekolojik muayene kadın sağlığının vazgeçilmez bir öğesidir.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
       <div class="svc reveal" data-svc="tupbebek"><div class="ic"><svg><use href="#i-flask"/></svg></div><h3>Aşılama ve Tüp Bebek</h3><p>Bebek hayalinize ulaşmanız için kişiye özel tedavi planları.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
@@ -393,7 +401,7 @@ footer .logo b{color:#fff}
       <div class="svc reveal" data-svc="menopoz"><div class="ic"><svg><use href="#i-calm"/></svg></div><h3>Menopoz</h3><p>Menopoz ve osteoporozda hormonal ve hormonal olmayan tedaviler.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
       <div class="svc reveal" data-svc="onkoloji"><div class="ic"><svg><use href="#i-ribbon"/></svg></div><h3>Onkoloji ve Meme Hastalıkları</h3><p>Kadın kanserlerinde ve meme hastalıklarında erken tanı hayat kurtarır.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
       <div class="svc reveal" data-svc="vajinismus"><div class="ic"><svg><use href="#i-flower"/></svg></div><h3>Vajinismus ve Cinsel Sağlık</h3><p>Cinsel sorunlarda anlayışlı, mahremiyete saygılı yaklaşım.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
-      <div class="svc reveal" data-svc="cocuk"><div class="ic"><svg><use href="#i-child"/></svg></div><h3>Çocuk Sağlığı</h3><p>Bebeğiniz doğduktan sonra da çocuk doktorumuzla yanınızdayız.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
+      <div class="svc reveal" data-svc="cocuk"><div class="ic"><svg><use href="#i-child"/></svg></div><h3>Çocuk Sağlığı</h3><p>Çocuk doktorumuzla bebeğinizin ve çocuğunuzun yanındayız.</p><span class="more">Detaylı bilgi <svg class="i" style="width:16px"><use href="#i-arrow"/></svg></span></div>
     </div>
   </div>
 </section>
@@ -421,6 +429,25 @@ footer .logo b{color:#fff}
   </div>
 </section>
 
+<!-- GALERİ -->
+<section class="gallery" id="galeri">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Merkezimizden Kareler</span>
+      <h2>Gelmeden önce bizi tanıyın</h2>
+      <p>Büyütmek için fotoğraflara tıklayın.</p>
+    </div>
+    <div class="gal-grid">
+      <button type="button" class="gal reveal"><img loading="lazy" width="900" height="1200" src="img/merkez-danisma.jpg" alt="Danışma ve karşılama"><span>Danışma ve karşılama</span></button>
+      <button type="button" class="gal reveal"><img loading="lazy" width="900" height="1200" src="img/merkez-bekleme.jpg" alt="Bekleme alanı"><span>Bekleme alanı</span></button>
+      <button type="button" class="gal reveal"><img loading="lazy" width="900" height="1200" src="img/merkez-muayene-1.jpg" alt="Muayene odası"><span>Muayene odası</span></button>
+      <button type="button" class="gal reveal"><img loading="lazy" width="900" height="1200" src="img/merkez-muayene-2.jpg" alt="Muayene odası"><span>Muayene odası</span></button>
+      <button type="button" class="gal reveal"><img loading="lazy" width="900" height="1200" src="img/merkez-koridor.jpg" alt="Koridor ve asansör"><span>Koridor ve asansör</span></button>
+      <button type="button" class="gal reveal"><img loading="lazy" width="900" height="1200" src="img/merkez-giris.jpg" alt="Giriş"><span>Giriş</span></button>
+    </div>
+  </div>
+</section>
+
 <!-- DOKTORLAR -->
 <section class="doctors" id="doktorlar">
   <div class="wrap">
@@ -442,11 +469,11 @@ footer .logo b{color:#fff}
     <div class="sec-head center reveal">
       <span class="eyebrow">Videolar</span>
       <h2>Merak ettiklerinizi hekimlerimizden dinleyin</h2>
-      <p>Gebelik, doğum ve kadın sağlığı üzerine bilgilendirici videolar.</p>
+      <p>Gebelik ve kadın sağlığı üzerine bilgilendirici videolar.</p>
     </div>
     <div class="vid-grid">
       <!-- data-yt kısmına YouTube video kimliğini yazın (youtube.com/watch?v=BURASI) -->
-      <div class="vid reveal" data-yt=""><div class="vid-thumb" style="background:linear-gradient(135deg,#f0b7bd,#d24b5a)"><span class="play"><svg class="i"><use href="#i-play"/></svg></span></div><div class="vid-body"><h3>Ağrısız doğum nedir, kimlere uygulanır?</h3><span>Hekimlerimizden bilgilendirme</span></div></div>
+      <div class="vid reveal" data-yt=""><div class="vid-thumb" style="background:linear-gradient(135deg,#f0b7bd,#d24b5a)"><span class="play"><svg class="i"><use href="#i-play"/></svg></span></div><div class="vid-body"><h3>Jinekolojik muayene neden önemli?</h3><span>Hekimlerimizden bilgilendirme</span></div></div>
       <div class="vid reveal" data-yt=""><div class="vid-thumb" style="background:linear-gradient(135deg,#c7d6ce,#7d9a8c)"><span class="play"><svg class="i"><use href="#i-play"/></svg></span></div><div class="vid-body"><h3>Hafta hafta gebelik</h3><span>Hekimlerimizden bilgilendirme</span></div></div>
       <div class="vid reveal" data-yt=""><div class="vid-thumb" style="background:linear-gradient(135deg,#f2d4c2,#d9a07f)"><span class="play"><svg class="i"><use href="#i-play"/></svg></span></div><div class="vid-body"><h3>Aşılama ve tüp bebek tedavisi</h3><span>Hekimlerimizden bilgilendirme</span></div></div>
     </div>
@@ -462,7 +489,7 @@ footer .logo b{color:#fff}
       <p>Etik değerlere, hasta ve çalışan haklarına saygılı; dürüst, şeffaf ve ulaşılabilir bir sağlık kuruluşuyuz.</p>
     </div>
     <div class="mv-grid">
-      <div class="mv reveal"><h3>Misyonumuz</h3><p>Kadın doğum sağlık hizmetlerinde tıbbın ulaştığı en üst düzeyde; güvenilir, hasta odaklı ve kaliteli hizmet veren, hasta ve çalışan güvenliğini ön planda tutan, yenilikçi ve sürekli kendini geliştiren öncü bir kuruluş olmak.</p></div>
+      <div class="mv reveal"><h3>Misyonumuz</h3><p>Kadın sağlığı hizmetlerinde tıbbın ulaştığı en üst düzeyde; güvenilir, hasta odaklı ve kaliteli hizmet veren, hasta ve çalışan güvenliğini ön planda tutan, yenilikçi ve sürekli kendini geliştiren öncü bir kuruluş olmak.</p></div>
       <div class="mv reveal"><h3>Vizyonumuz</h3><p>Sunduğumuz hizmetin bilimselliği ve kalitesiyle ülkemizde ilklerin içinde yer almak; uluslararası alandaki en üst düzey uygulamaları takip ederek tıbbın gelişimine katkıda bulunmak.</p></div>
       <div class="mv reveal"><h3>Kurumsal Değerlerimiz</h3><p>Dürüstlük, sorumluluk, güvenilirlik, şeffaflık ve ulaşılabilirlik; eğitim, araştırma, paylaşım ve sürekli iyileştirme anlayışıyla, ekip ruhu içinde hareket etmek.</p></div>
     </div>
@@ -497,8 +524,7 @@ footer .logo b{color:#fff}
       <a href="tel:+902623330026" class="btn btn-primary"><svg class="i"><use href="#i-phone"/></svg> 0262 333 00 26</a>
     </div>
     <div class="reveal">
-      <details open><summary>Ağrısız doğum merkezinizde uygulanıyor mu?</summary><p>Evet. Ağrısız doğum merkezimizde uygulanmaktadır. Doğumda veya sezaryen operasyonunda ağrı hissini ortadan kaldırmak için kullanılan bölgesel bir anestezi yöntemidir.</p></details>
-      <details><summary>Jinekolojik muayeneye ne sıklıkla gitmeliyim?</summary><p>Herhangi bir şikâyetiniz olsun ya da olmasın, yılda bir kez düzenli jinekolojik muayene öneriyoruz. Muayene yalnızca birkaç dakika sürer ve paylaştığınız bilgiler onayınız olmadan kimseyle paylaşılmaz.</p></details>
+      <details open><summary>Jinekolojik muayeneye ne sıklıkla gitmeliyim?</summary><p>Herhangi bir şikâyetiniz olsun ya da olmasın, yılda bir kez düzenli jinekolojik muayene öneriyoruz. Muayene yalnızca birkaç dakika sürer ve paylaştığınız bilgiler onayınız olmadan kimseyle paylaşılmaz.</p></details>
       <details><summary>Ne zaman kısırlık tedavisi düşünmeliyim?</summary><p>En az 1 yıl korunmasız ve düzenli ilişkiye rağmen gebelik oluşmuyorsa bir uzmana başvurmanız önerilir.</p></details>
       <details><summary>Tahlil sonuçlarımı nasıl öğrenebilirim?</summary><p>Sonuçlarınıza sitemizdeki “Online Sonuç ve Randevu” bağlantısından internet üzerinden ulaşabilirsiniz.</p></details>
       <details><summary>SGK veya özel sigortam geçerli mi?</summary><p>SGK ve birçok özel sigorta şirketiyle anlaşmalıyız. Anlaşmalı kurumlar listemizi inceleyebilir ya da bizi arayarak poliçenizin kapsamını öğrenebilirsiniz.</p></details>
@@ -511,7 +537,7 @@ footer .logo b{color:#fff}
   <div class="wrap">
     <div class="cta-band reveal">
       <div>
-        <h2>Annelik yolculuğunuza bugün güvenle başlayın</h2>
+        <h2>Sağlığınız için ilk adımı bugün atın</h2>
         <p>Online randevu alabilir, bizi arayabilir ya da formu doldurarak bize e-posta gönderebilirsiniz.</p>
         <p style="margin-top:20px;display:flex;align-items:center;gap:10px;font-weight:600"><svg class="i"><use href="#i-phone"/></svg> <a href="tel:+902623330026">0 (262) 333 00 26</a></p>
         <a href="http://www.medisoftweb.com/default.asp?FIRMAID=2533&amp;Button=" target="_blank" rel="noopener" class="btn" style="background:#fff;color:var(--rose-d);margin-top:20px">Online Sonuç ve Randevu <svg class="i"><use href="#i-arrow"/></svg></a>
@@ -519,7 +545,7 @@ footer .logo b{color:#fff}
       <form id="form">
         <input required placeholder="Adınız Soyadınız" name="ad">
         <input required type="tel" placeholder="Telefon Numaranız" name="tel">
-        <select name="birim"><option>Gebelik Takibi</option><option>Ağrısız Doğum</option><option>Aşılama ve Tüp Bebek</option><option>Jinekolojik Muayene</option><option>Çocuk Sağlığı</option><option>Diğer</option></select>
+        <select name="birim"><option>Gebelik Takibi</option><option>Aşılama ve Tüp Bebek</option><option>Jinekolojik Muayene</option><option>Çocuk Sağlığı</option><option>Diğer</option></select>
         <textarea rows="2" placeholder="Mesajınız (isteğe bağlı)" name="mesaj"></textarea>
         <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
         <label style="display:flex;gap:8px;align-items:flex-start;font-size:.8rem;color:var(--muted);line-height:1.4"><input type="checkbox" required style="margin-top:3px;width:auto"> Bilgilerimin randevu talebim için klinik tarafından kullanılmasını kabul ediyorum.</label>
@@ -552,7 +578,7 @@ footer .logo b{color:#fff}
         <img src="img/izmitkdmlogo-footer.png" alt="Özel İzmit Kadın Doğum" style="height:80px;background:#fff;border-radius:14px;padding:8px">
         <p style="margin-top:16px;font-size:.92rem;max-width:300px">Özel İzmit Kadın Doğum ve Çocuk Sağlığı Tıp Merkezi — kadın sağlığının her döneminde yanınızdayız.</p>
       </div>
-      <div><h4>Hizmetler</h4><ul><li><a href="#hizmetler">Ağrısız Doğum</a></li><li><a href="#hizmetler">Gebelik (Obstetri)</a></li><li><a href="#hizmetler">Aşılama ve Tüp Bebek</a></li><li><a href="#hizmetler">Genel Jinekoloji</a></li><li><a href="#hizmetler">Çocuk Sağlığı</a></li></ul></div>
+      <div><h4>Hizmetler</h4><ul><li><a href="#hizmetler">Gebelik (Obstetri)</a></li><li><a href="#hizmetler">Aşılama ve Tüp Bebek</a></li><li><a href="#hizmetler">Genel Jinekoloji</a></li><li><a href="#hizmetler">Çocuk Sağlığı</a></li></ul></div>
       <div><h4>Kurumsal</h4><ul><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#doktorlar">Doktorlarımız</a></li><li><a href="#videolar">Videolar</a></li><li><a href="#kurumlar">Anlaşmalı Kurumlar</a></li><li><a href="https://instagram.com/izmitkdm" target="_blank" rel="noopener">Instagram: @izmitkdm</a></li></ul></div>
       <div><h4>İletişim</h4><ul><li><a href="tel:+902623330026">0 (262) 333 00 26</a></li><li>Faks: 0 (262) 333 00 27</li><li><a href="mailto:ozelizmitkdm@hotmail.com">ozelizmitkdm@hotmail.com</a></li><li>Cedit Mah. Halit Molla Sok. No:7 İzmit / Kocaeli</li></ul></div>
     </div>
@@ -569,7 +595,6 @@ footer .logo b{color:#fff}
 
 <script>
 const SVC = {
-  agrisiz:["Ağrısız Doğum","Ağrısız doğum merkezimizde uygulanmaktadır.","Doğumda veya sezaryen operasyonunda ağrı hissini ortadan kaldırmak için kullanılan bölgesel anestezi yöntemidir. Anne doğum boyunca bilinçli kalır ve bebeğiyle tanışma anını huzurla yaşar."],
   gebelik:["Gebelik (Obstetri)","Gebelik; döllenme ile başlayan, bebeğin gelişimiyle birlikte annenin tüm vücudunu etkileyen özel bir süreçtir. İlk trimester, bebeğinizin organ gelişiminin büyük ölçüde tamamlandığı, bedeninizin gebeliğe uyum sağladığı dönemdir.","Hafta hafta gebelik takibimizle siz ve bebeğinizin sağlığını yakından izliyor, her kontrolde sorularınıza zaman ayırıyoruz."],
   jinekoloji:["Genel Jinekoloji","Düzenli jinekolojik muayene kadın sağlığının vazgeçilmez bir öğesidir. Herhangi bir şikâyeti olsun ya da olmasın, cinsel yönden aktif her kadının yılda bir kez muayene olması önerilir.","Muayene yalnızca 1–2 dakika sürer. Doktorunuzla paylaştığınız bilgiler onayınız olmadan eşiniz ve yakınlarınız dahil hiç kimseyle paylaşılmaz."],
   tupbebek:["Aşılama ve Tüp Bebek","Tüp bebek, klasik yöntemlerle hamile kalamayan kadınlarda uygulanan bir tedavi şeklidir. Sperm ve yumurta hücreleri laboratuvar ortamında birleştirilir, oluşan embriyolar anne rahmine transfer edilir.","Uygun çiftlerde ilk basamak olarak aşılama (inseminasyon) yöntemi de uygulanır. Size en uygun tedaviyi detaylı değerlendirme sonrası birlikte planlıyoruz."],
@@ -581,12 +606,13 @@ const SVC = {
   cocuk:["Çocuk Sağlığı","Çocuk Sağlığı ve Hastalıkları Uzmanımız Dr. Kamuran Tavlı ile bebeğiniz doğduğu andan itibaren takibini merkezimizde sürdürebilirsiniz.","Yenidoğan muayenesi, büyüme-gelişme takibi ve çocukluk dönemi hastalıklarında hizmet veriyoruz."]
 };
 const modal=document.getElementById('modal'),box=document.getElementById('modalBox'),mc=document.getElementById('modalContent');
-function openModal(html,video){mc.innerHTML=html;box.classList.toggle('video',!!video);modal.classList.add('open');document.body.style.overflow='hidden'}
+function openModal(html,video){mc.innerHTML=html;box.classList.toggle('video',!!video);box.classList.remove('photo');modal.classList.add('open');document.body.style.overflow='hidden'}
 function closeModal(){modal.classList.remove('open');mc.innerHTML='';document.body.style.overflow=''}
 document.getElementById('close').onclick=closeModal;
 modal.onclick=e=>{if(e.target===modal)closeModal()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 document.querySelectorAll('.svc').forEach(c=>c.onclick=()=>{const s=SVC[c.dataset.svc];openModal(`<h3>${s[0]}</h3><p>${s[1]}</p><p>${s[2]}</p><a href="tel:+902623330026" class="btn btn-primary">Bizi Arayın</a>`)});
+document.querySelectorAll('.gal').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');openModal(`<img src="${i.getAttribute('src')}" alt="${i.alt}">`);box.classList.add('photo')});
 document.querySelectorAll('.vid').forEach(v=>v.onclick=()=>{const id=v.dataset.yt;
   if(id)openModal(`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>`,true);
   else openModal(`<h3>Video yakında</h3><p>Bu video çok yakında yayında olacak. Güncel paylaşımlarımız için Instagram hesabımızı takip edebilirsiniz.</p><a href="https://instagram.com/izmitkdm" target="_blank" rel="noopener" class="btn btn-primary">@izmitkdm</a>`)});
